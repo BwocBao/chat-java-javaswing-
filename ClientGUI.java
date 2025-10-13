@@ -138,7 +138,7 @@ public class ClientGUI extends JFrame {
 
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
-            ClientGUI client = new ClientGUI("localhost", 123);
+            ClientGUI client = new ClientGUI("localhost", 1233);
             client.setVisible(true);
         });
     }

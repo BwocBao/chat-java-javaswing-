@@ -56,7 +56,7 @@ class WriterClient extends Thread {
 public class Client {
 
     private static final String HOST = "localhost";
-    private static final int PORT = 123;
+    private static final int PORT = 1233;
 
     public static void main(String[] args) {
         try {

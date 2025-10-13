@@ -86,7 +86,7 @@ class WriterServer extends Thread {
 
 public class Server {
 
-    private static final int PORT = 123;
+    private static final int PORT = 1233;
     private static List<Socket> clients = Collections.synchronizedList(new ArrayList<>());
 
     public static void main(String[] args) {
